@@ -27,13 +27,13 @@ Mes projets existent et se jouent déjà. Si l'un d'eux vous parle et que vous a
 
 **LevelWeb Studio**, c'est mon activité indépendante : développement web et jeu vidéo, du correctif ponctuel à la refonte complète d'un site, en passant par des prototypes gameplay. Une manière concrète de progresser en conditions réelles : délais, retours clients, contraintes techniques.
 
-➡️ **[Découvrir LevelWeb Studio](https://hugoflandrin.github.io/Portfolio/pages/LevelWeb-Studio.html)**
+➡️ **[Découvrir LevelWeb Studio](https://hugoflandrin.github.io/LevelWeb-Studio/index.html)**
 
 ### 🎯 Projet phare : 2D Game Engine
 
 Un moteur de jeu 2D maison, écrit en C++ avec SFML et Box2D, démontré par **Last Wing: Endless Waves**, un vrai shoot-em-up vertical que j'ai conçu et réalisé de A à Z : gameplay, UI, sound design et courbe de difficulté. À jouer en solo ou à deux (en local) en survie infinie, il est porté en WebAssembly et est donc **jouable directement dans le navigateur**, sur PC comme sur mobile, sans aucune installation.
 
-➡️ **[Essayer la démo sur le portfolio]([https://hugoflandrin.github.io/Portfolio/pages/2d-game-engine.html](https://hugoflandrin.github.io/Portfolio/pages/last-wing.html))**
+➡️ **[Essayer la démo sur le portfolio](https://hugoflandrin.github.io/LevelWeb-Studio/portfolio/pages/last-wing.html)**
 
 ### 💪 Points forts
 
